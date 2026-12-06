@@ -1,12 +1,8 @@
 # Trigon
 
-A Flutter-based streaming app and media player for Android, built with
-support for third-party content addons,embbed servers, local downloads, casting, and a
-full movie/TV show library experience.
+A Flutter-based streaming app and media player for Android.
 
 ## Features
-- Addon system for additional content sources
-- Embbed servers intergrated with an adblocker if prefered 
 - Downloads for offline playback (movies, tv shows)
 - Casting support (Google Cast, DLNA)
 - Picture-in-picture, background audio, and a full music player
